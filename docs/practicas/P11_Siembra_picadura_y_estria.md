@@ -266,8 +266,8 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Siembra combinada por picadura y estría en el tubo C](../assets/P11/picadura_y_estria_tubo_c_04.jpg)
 
-**Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.Se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
@@ -275,7 +275,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Resultado tras incubación de la siembra en estría del tubo A](../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg)
 
-**Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
+**Pie de foto técnico:** Se observa el crecimiento en forma de estrías.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
@@ -283,7 +283,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Resultado tras incubación de la siembra por picadura del tubo B](../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg)
 
-**Pie de foto técnico:** [Describe el crecimiento observado en la trayectoria de picadura o indica que no se observa.]<br>
+**Pie de foto técnico:** Se observa el crecimiento de la bacteria en el lugar donde se realizo la picadura.
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
@@ -291,8 +291,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Resultado tras incubación de la siembra combinada por picadura y estría del tubo C](../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg)
 
-**Pie de foto técnico:** [Describe por separado el crecimiento en profundidad y en la superficie inclinada, o indica que no se observa.]<br>
-
+**Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.
 ---
 
 ## 11. Incidencias y acciones correctoras
