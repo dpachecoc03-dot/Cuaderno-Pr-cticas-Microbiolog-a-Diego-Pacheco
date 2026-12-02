@@ -143,8 +143,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
 
-**Pie de foto técnico:** [Describe la colonia y añade su código docente, sin datos sensibles.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja / material docente autorizado]
+**Pie de foto técnico:** Colonia de Streptococcus en agar nutritivo.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 2 — Preparación del frotis
 
@@ -152,8 +152,14 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
 
-**Pie de foto técnico:** [Describe la preparación real del frotis y el paso de fijación aplicado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:**  Deposita una gota de suero fisiológico estéril en el portaobjetos; con un asa estéril y enfriada, toma una pequeña porción de colonia y emulsiónala hasta obtener una suspensión homogénea.
+Extiende la suspensión en una capa fina y uniforme. Deja secar completamente al aire antes de fijar el frotis; evita que quede una preparación gruesa.
+Fija el frotis seco conforme a las condiciones autorizadas por el centro. Usa el mechero Bunsen solo si se ha autorizado esa forma de fijación y bajo supervisión.
+Coloca el portaobjetos horizontal en el puente y aplica cristal violeta durante el tiempo y volumen indicados por el inserto o etiqueta del kit.
+Lava suavemente con agua destilada según las instrucciones del kit; aplica Lugol durante el tiempo establecido por el centro y recoge los líquidos por la ruta comunicada.
+Enjuaga con ayuda del frasco lavador sin arrastrar el frotis y decolora con el reactivo especificado; sigue el modo y la duración autorizados, evitando salpicaduras y sobredecoloración.
+Detén la decoloración, tras el tiempo indicado, añadiendo agua con el frasco lavador. Aplica safranina durante el tiempo establecido y realiza el lavado final.
+**Autoría y procedencia:** Compartida con el grupo.
 
 ### Imagen 3 — Aplicación de colorantes y mordiente
 
@@ -161,8 +167,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
 
-**Pie de foto técnico:** [Describe la fase de tinción que realmente se observa.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Con el portaobjetos sobre el puente de tinción completamente seco, se le añade una cantidad de colorante primario que tape todo la muestra y se mantiene durante 1 minuto, pasado el minuto se limpia con agua destilada, este mismo proceso se lleva acabo con el lugol.
+**Autoría y procedencia:** Compartida con el grupo.
 
 ### Imagen 4 — Decoloración y contraste
 
@@ -170,8 +176,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
 
-**Pie de foto técnico:** [Describe la decoloración y/o el contraste sin anticipar el resultado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** La decoloración se realizo correctamente, ya que se puede observar que la muestra ha atrapado el colorante (sin excesos) .
+**Autoría y procedencia:** Compartida con el grupo.
 
 ### Imagen 5 — Campo microscópico de la preparación teñida a 40x
 
@@ -179,8 +185,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo y el aumento observado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Colonia de Streptococcus grampositivos agrupados en racimos. Observado en el microscopio a un aumento de x40.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
@@ -188,9 +194,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
-
+**Pie de foto técnico:** Colonia de Streptococcus grampositivos agrupados en racimos. Observado en el microscopio a un aumento de x100,utilizando el aceite de inmersión.
+**Autoría y procedencia:** Propia. 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
