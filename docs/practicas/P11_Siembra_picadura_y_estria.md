@@ -239,8 +239,8 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Cultivo o colonia asignada para la siembra](../assets/P11/cultivo_o_colonia_asignada_01.jpg)
 
-**Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Cultivo de Corynebacterium en placa agar nutritivo.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
@@ -248,7 +248,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Siembra en estría sobre la superficie inclinada del tubo A](../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg)
 
-**Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
+**Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
@@ -257,7 +257,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Siembra por picadura en el medio sólido recto del tubo B](../assets/P11/picadura_en_tubo_recto_b_03.jpg)
 
-**Pie de foto técnico:** [Describe la trayectoria de entrada y retirada del hilo.]<br>
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
