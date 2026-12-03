@@ -249,7 +249,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ![Siembra en estría sobre la superficie inclinada del tubo A](../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg)
 
 **Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Autoría y procedencia:** Propia 
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
@@ -258,7 +258,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ![Siembra por picadura en el medio sólido recto del tubo B](../assets/P11/picadura_en_tubo_recto_b_03.jpg)
 
 **Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Autoría y procedencia:** Propia 
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
