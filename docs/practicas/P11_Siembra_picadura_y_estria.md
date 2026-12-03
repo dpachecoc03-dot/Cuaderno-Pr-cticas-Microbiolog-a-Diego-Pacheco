@@ -292,6 +292,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ![Resultado tras incubación de la siembra combinada por picadura y estría del tubo C](../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg)
 
 **Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.
+
 ---
 
 ## 11. Incidencias y acciones correctoras
