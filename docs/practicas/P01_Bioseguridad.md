@@ -141,9 +141,9 @@ Para trabajar con seguridad utilizamos bata, guantes, alcohol desinfectante e in
 
 | Riesgo o fuente de contaminación | Consecuencia posible | Medida preventiva seleccionada |
 |---|---|---|
-| No hay protocolo específico | [Completa] | [Completa] |
-| No existe un kit de derrames | [Completa] | [Completa] |
-| No hay una zona de recepción | [Completa] | [Completa] |
+| No hay protocolo específico | [No saber cómo actuar en caso de que se produzca un derrame en el laboratorio] | [Crear un protocolo desde el centro para poder seguirlo en derrames posteriores] |
+| No existe un kit de derrames | [No actuar con tanta rapidez ante un derrame y provocar consecuencias más graves] | [Crear un kit de derrames] |
+| No hay una zona de recepción | [No tener espacio para poder trabajar y no tener organización a la hora de la recepción] | [Acondicionar un espacio para la recepción separada de las otras zonas de trabajo] |
 
 ### 7.3 EPI y barreras seleccionados
 
@@ -163,15 +163,15 @@ Para trabajar con seguridad utilizamos bata, guantes, alcohol desinfectante e in
 |---|---|---|---|
 | Zona y señalización analizadas |  No existe ni zona ni señalización adecuada en el laboratorio |  No  |  Debería de haber una zona específica para no correr riesgos innecesarios |
 | Recepción e identificación trazables |  Inexistencia de procedimiento adecuado  |  No  | Debería de existir un protocolo que nos guiara a la hora de realizar la prueba |
-| Derrame contenido y descontaminado | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Residuos procesados y eliminados correctamente | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Registro y comunicación final | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Derrame contenido y descontaminado | Se observa que el derrame se ha contenido y descontaminado mediante la bandeja de contención, papel absorbente, desinfectante (alcohol al 70º) y una bolsa para eliminar los desechos generados[] | [Sí] | [ Es necesario un material adecuado para que se de el correcto control del derrame y su posterior descontaminación] |
+| Residuos procesados y eliminados correctamente | [Se observa que se han producido residuos: papel absorbente impregnado en agua contaminada] | [Sí] | [Es necesaria la buena gestión de los residuos generados en el laboratorio para que no supongan ningún riesgo] |
+| Registro y comunicación final | [Se observa que se ha procedido de la forma correcta según el protocolo al derramarse un poco de la muestra ] | [Parcialmente] | [Gracias al seguimiento y cumplimiento del procedimiento que se muestra en la práctica se pudo extinguir con éxito el derrame y eliminar todos los desechos que se produjeron ] |
 
 ### 9.2 Resultado principal de la práctica
 
 Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepción, aceptar o aislar una muestra, responder a un derrame, gestionar residuos y documentar una actuación segura.
 
-[Escribe aquí el resultado principal.]
+[En general creo que me he desenvuelto bastante bien, y he realizado la práctica siguiendo las pautas marcadas, no obstante creo que con el paso del tiempo y la realización de más prácticas iré mejorando en todos los aspectos]
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -190,16 +190,16 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 ![Recepción correcta de la muestra](../assets/P01/recepcion_correcta_de_la_muestra_02.jpg)
 
 - **Pie de foto:** Observamos que al no tener zona especial de recepción tenemos que improvisar una, cogemos una bandeja, papel para secar y desinfectar, alcohol y una bolsa para tirar el papel utilizado para limpiar la zona.
-- **Comprobación técnica asociada:** [Explica por qué la recepción es conforme o por qué la muestra se aislaría]
+- **Comprobación técnica asociada:** [Recepción correcta ya que se trata de agua sin ningun tipo de riesgo biológico.]
 - **Momento del procedimiento:** Cuando se recibe la muestra en el laboratorio.
 
 ### Imagen 3 — Workflow o ciclo habitual de una muestra
 
 ![Workflow o ciclo habitual de una muestra](../assets/P01/workflow_del_ciclo_de_la_muestra_03.jpg)
 
-- **Pie de figura:** [Describe las fases representadas: recepción, identificación, procesamiento, almacenamiento o eliminación]
+- **Pie de figura:** [Se representan la recepción de la muestra, manipulación y apertura de la muestra, derrame y contención, análisis de la muestra, gestión de residuos, limpieza y descontaminación del material, y cumplimentación de registros y cierre del procedimiento.]
 - **Origen y autorización:** Imagen creada con Chatgpt
-- **Relación con el procedimiento:** [Explica qué fase de la práctica se conecta con el ciclo]
+- **Relación con el procedimiento:** [La práctica esta directamente relacionada con las etapas que aparecen, y se procede tal y como se muestra en el dibujo.]
 
 ### Imagen 4 — Simulación del derrame y respuesta inicial
 
@@ -214,26 +214,26 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 ![Procesamiento y eliminación correcta de la muestra](../assets/P01/procesamiento_y_eliminacion_de_la_muestra_05.jpg)
 
 - **Pie de foto:** Se tarta del derrame de la muestra de agua contaminada, cuando se limpia la zona el papel utilizado se deposita en una bolsa de plástico asilada y esta se tira a la basura correspondiente.
-- **Ruta autorizada:** [Completa según el protocolo del centro]
-- **Relación con la trazabilidad:** [Explica qué registro o decisión respalda]
+- **Ruta autorizada:** [Innexistencia de prtocolo en el centro]
+- **Relación con la trazabilidad:** [Actuamos siguiendo el PNT específico, por falta de protocolo.]
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| [no se detectaron incidencias] | [nada] | [ninguna] | [No] |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la práctica. Relaciona el análisis de la zona, la recepción de la muestra, el EPI seleccionado, la respuesta al derrame y el procesamiento de residuos. Justifica tus decisiones con el PNT del centro o, si no existe, con el manual de la OMS enlazado en el apartado 4.
 
-[Escribe aquí tu interpretación técnica.]
+[A pesar de que el laboratorio no cuenta con una zona específica de recepción de muestras ni con señalización para derrames, la resolución del incidente fue óptima. Para suplir la falta de espacio dedicado, se habilitó un área en la mesa de trabajo; respecto a la señalización, dado el reducido número de personas presentes y el carácter no biológico de la muestra, se alertó al personal de forma verbal e inmediata. Si bien la actuación no siguió literalmente lo estipulado en el apartado 3.8 del manual de la OMS (referenciado en el apartado 4), el procedimiento aplicado fue correcto al adaptarse a las características del derrame: se emplearon bata y guantes como EPI, se ejecutó el protocolo descrito en el apartado 5 (procedimiento 2) y los residuos se desecharon conforme a la normativa de gestión vigente.]
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de la práctica y qué evidencias concretas lo demuestran. Menciona también alguna limitación de la simulación o de la actividad realizada.
 
-[Escribe aquí tu conclusión.]
+[La práctica se realizo llegando a obtener un resultado óptimo, ya que supe actuar contra el derrame y contenerlo. Limitación, falta de protocolo.]
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -241,19 +241,19 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué comprobación de la recepción o del derrame consideraste más crítica para evitar una exposición o contaminación, y cómo verificaste que se realizó correctamente?
 
-   [Respuesta del alumnado]
+   [Considero que los factores más críticos fueron contener el vertido dentro de una bandeja y actuar con rapidez para cubrirlo con material absorbente. Se verificó que la intervención fue correcta al comprobar que el derrame no se extendió y se eliminó de forma ágil y sin complicaciones.]
 
 2. **Interpretación:** Ante el derrame simulado, ¿qué indicios utilizaste para decidir la contención, la descontaminación y el circuito de residuos? Explica por qué descartaste otras opciones.
 
-   [Respuesta del alumnado]
+   [Para definir las medidas de contención, los procedimientos de descontaminación y el circuito de gestión de residuos, revisé la documentación e identificación de la muestra. Estos registros confirmaron que se trata de agua libre de riesgos biológicos.]
 
 3. **Conclusiones:** ¿Qué evidencia demuestra con mayor claridad que la muestra fue recibida, procesada o eliminada de forma segura y trazable? Justifica la elección.
 
-   [Respuesta del alumnado]
+   [Este documento asegura la trazabilidad al detallar cada paso y su resultado, facilitando detectar aciertos y errores para evitar que se repitan en futuras prácticas.]
 
 4. **Aprendizaje y transferencia:** ¿Qué hábito concreto aplicarás en las próximas prácticas de microbiología y cómo ayudará a prevenir errores o riesgos reales?
 
-   [Respuesta del alumnado]
+   [En próximas prácticas, leeré con atención el procedimiento previo para ejecutar correctamente cada paso y minimizar riesgos, evitando tanto errores de procedimiento como una mala gestión de residuos.]
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
