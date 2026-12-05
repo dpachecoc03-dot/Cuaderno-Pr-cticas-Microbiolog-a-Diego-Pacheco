@@ -128,22 +128,21 @@ El guion de práctica aportado por el profesorado, *P1_Observación de agua esta
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Muestra ambiental autorizada / preparación comercial segura / vídeo microscópico / otra; descríbela]
-- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
-
+- **Nombre y apellidos:** Diego Pacheco Calderón
+- **Fecha real de realización:** [24/09/2026]
+- **Grupo:** [2ºLCB]
+- **Pareja de trabajo, si procede:** [Trabajo individual]
+- **Rol o tarea principal que realizaste:** [Observar muestra en microscópio]
+- **Modalidad realmente realizada:** [Observar agua estancada mediante un microscópio]
+- **Código o descripción de la muestra/material docente:** Agua de la fuente de Santa Eulalia
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 8.1 Verificación previa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
+| Autorización o modalidad segura de la muestra | [Agua estancada de la fuente de Santa Eulalia] |
+| Estado del portaobjetos y cubreobjetos | [] |
 | Material y equipo efectivamente utilizados | [Completa] |
 | Aumento(s) utilizado(s) | [Completa] |
 | Medidas de seguridad aplicadas | [Completa] |
