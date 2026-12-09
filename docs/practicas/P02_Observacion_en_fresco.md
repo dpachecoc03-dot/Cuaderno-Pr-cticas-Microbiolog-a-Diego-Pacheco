@@ -261,8 +261,8 @@ Aun así, esta evidencia tiene un defecto, la esquematización del mismo, ya que
 | Agrupamiento | Individual |
 | Modalidad y origen de la muestra o evidencia | Agua fuente de santa eulalia |
 | Materiales o lotes relevantes | No aplicaba |
-| Controles | | |
-| Resultado | [Resume o enlaza al apartado 9.3] |
+| Controles | | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P02_Observacion_en_fresco.md#91-comprobaci%C3%B3n-de-calidad-de-la-preparaci%C3%B3n|
+| Resultado |  |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
 | Ruta de residuos aplicada | | Los portaobjetos se desecharon en el contenedor para residuos cortopunzantes, la muestra líquida sobrante se eliminó por el desagüe mientras corre agua del grifo y las pipetas Pasteur, recipientes donde estaban contenidas las muestras, los guantes y el papel absorbente tras desinfectar la zona de trabajo se eliminaron en el contenedor de residuos asimilables a urbanos |
