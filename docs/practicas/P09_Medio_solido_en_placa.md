@@ -109,14 +109,14 @@ El protocolo docente adjunto (Práctica 3) propone 125 mL como volumen aproximad
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Equipo de trabajo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio de Microbiología; describe cualquier fase que no hayas realizado personalmente]
-- **Nombre o código del medio preparado:** [Completa]
-- **Volumen previsto:** `125 mL` de Agar nutritivo; el protocolo docente estima unas seis placas. Registra el volumen y número realmente obtenidos, si procede.
+- **Nombre y apellidos:** Diego Pacheco Calderón
+- **Fecha real de realización:** - 14/10/2026
+- **Grupo:** 2º LCB
+- **Equipo de trabajo, si procede:** Trabajo en pareja: Cristina Manzano, Rebeca Vicho y Diego Pacheco.
+- **Rol o tarea principal que realizaste:** Realizar la medición del agua destilada para la preparación del medio de cultivo en placa con agar nutritivo comercial.
+- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio de Microbiología
+- **Nombre o código del medio preparado:** Agar nutritivo comercial
+- **Volumen previsto:** 125 mL de Agar nutritivo; el protocolo docente estima unas seis placas. Registra el volumen y número realmente obtenidos, si procede.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -144,7 +144,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 | Aspecto | Registro del alumnado |
 | Cálculos (si procede) |Según la fórmula: *masa de polvo (g) = dosificación indicada (g/L) × 0,125 L*, calculamos la masa de agar nutritivo que pesaremos posteriormente para realizar el medio de cultivo. La dosificación indicada es de 23 gramos por litro, este dato lo cogeremos del bote de agar nutritivo, y el resultado de la masa de polvo es de 2,875g, que redondeamos a 2,88g porque la balanza no da el resultado con tres decimales.
 | Configuración de equipos (si procede) | Hemos usado una balanza portátil de la marca Metria, el calentamiento del agua destilada hemos utilizado un microondas de la marca Bluesky y para autoclavar el medio de cultivo hemos usado un autoclave de la marca Presoclave 3 plus, con el programa 4.|
-
+| Características del producto o resultado final | Hemos obtenido 125 ml del medio de cultivo para 6 placas de cultivo. Tiene un color amarillento y la cantidad de medio de cultivo es escaso para las 6 placas. Hay que esperar para que se enfríe y gelifique y entonces ya estaría listo para la siembra |
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 > Sube imágenes propias, pertinentes y tomadas de acuerdo con las normas del centro. No incluyas rostros, datos personales, etiquetas con información sensible ni material cuya fotografía esté prohibida. Si la evidencia procede de una demostración, de un registro docente o de placas ya preparadas, indícalo: no puede presentarse como ejecución propia.
@@ -156,7 +156,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 - **Pie de foto:**  En la foto de la pesada se observa la balanza en la que aparece un vidrio de reloj con el agar nutritivo desecado que debemos pesar.
   En la foto de la transferencia se observa el agar nutritivo cayendo al vaso de precipitado con agua destilada para su posterior disolución.
 - **Dato de trazabilidad o calidad que demuestra:** lote del agar nutritivo: 111131
-- **Autoría y origen:** [Propia / compartida con tu equipo / material docente autorizado]
+- **Autoría y origen:** - Pesada: Propia; Transferencia: compartida 
+
 
 ### Imagen 2 — Calentamiento del medio tras la mezcla
 
@@ -164,7 +165,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 - **Pie de foto:** El agar se disolvió en un vaso de precipitado, agua caliente y un varilla de vidrio. Tras no quedar grumos la mezcla se llevó a un frasco de autoclave, que no se cerró del todo y se calentó hasta ebullición en el microondas.
 - **Control o decisión técnica que demuestra:** El agar se disolvió en un vaso de precipitado, agua caliente y un varilla de vidrio. Tras no quedar grumos la mezcla se llevó a un frasco de autoclave, que no se cerró del todo y se calentó hasta ebullición en el microondas.
-- **Autoría y origen:** [Ejecución propia / demostración docente / registro docente; especifica]
+- **Autoría y origen:** Compartida
 
 ### Imagen 3 — Recipiente dentro del autoclave
 
@@ -172,24 +173,21 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 - **Pie de foto:** El recipiente lleva las iniciales de los componentes del equipo para identificarlo. La botella se metió en el autoclave con media vuelta menos en el tapón para que no estuviera cerrado herméticamente.
 - **Dato de trazabilidad o seguridad que demuestra:** El recipiente lleva las iniciales de los componentes del equipo para identificarlo. La botella se metió en el autoclave con media vuelta menos en el tapón para que no estuviera cerrado herméticamente.
-- **Autoría y origen:** [Ejecución propia / demostración docente / registro docente; especifica]
-
+- **Autoría y origen:** Compartida
 ### Imagen 4 — Dispensación aséptica en placas
 
 ![Incorporación aséptica del medio esterilizado a las placas](../assets/P09/dispensacion_aseptica_en_placas_04.jpg)
 
-- **Pie de foto:** [La imagen debe mostrar cómo se incorpora a las placas el medio tras su esterilización, de manera aséptica]
-- **Zona autorizada y control aplicado:** [Cabina de seguridad biológica o entorno de la llama; explica la técnica aséptica observada]
-- **Autoría y origen:** [Ejecución propia / demostración docente / registro docente; especifica]
-
+- **Pie de foto:**- La imagen mostre cómo se incorpora a las placas el medio tras su esterilización, de manera aséptica entorno a la llama del mechero Bünsen.
+- **Zona autorizada y control aplicado:** En el entorno de la llama se crea una zona de asepsia donde se llenarán las placas con el medio aún líquido pero ya frío. Se debe acercar la boca de la botella con el medio antes de llenar la placa para, pero con cuidado de no dejarlo demasiado tiempo cerca de la llama, ya que la parte de plástico se podría quemar. Al llenar la placa no se pueden alejar las demás para que no se contaminen.
+- **Autoría y origen:** Compartida con el grupo
 ### Imagen 5 — Placas finales etiquetadas o control de calidad
 
 ![Placas finales etiquetadas o control de calidad](../assets/P09/placas_finales_etiquetadas_o_control_de_calidad_05.jpg)
 
-- **Pie de foto:** [Aspecto, grosor, rotulado o control de las placas]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita tu conclusión]
-- **Autoría y origen:** [Completa]
-
+- **Pie de foto:** -  Las placas se observan con el aspecto adecuado, con un grosor de aproximadamente 3-4 mm, y han sido rotuladas con la fecha de la preparación, el grupo que lo realizó y el medio de cultivo que contienen.
+- **Relación con el resultado principal:** Esta evidencia respalda la conclusión, ya que, a pesar de las incidencias, se pudo realizar el llenado de las placas sin ningún problema.
+- **Autoría y origen:** Compartida con el grupo
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
@@ -200,7 +198,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 Interpreta si las placas obtenidas cumplen los criterios de fórmula, gelificación, homogeneidad, dispensación, identificación y control previstos. Explica qué evidencia sostiene esa valoración, qué resultado debe mantenerse pendiente hasta completar el control de esterilidad y por qué una placa aparentemente correcta no garantiza por sí sola su aptitud para uso posterior.
 
-[Escribe aquí tu interpretación técnica.]
+Las placas preparadas cumplen, aparentemente, los criterios de homogeneidad, solidificación y etiquetado. El medio presenta un aspecto uniforme y un color amarillento. Sin embargo, para confirmar su calidad, es necesario comprobar que no exista contaminación y que el medio esté correctamente solidificado. Por tanto, su aspecto es adecuado, aunque debe verificarse antes de utilizarlo.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -213,30 +211,36 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué decisión sobre la fórmula, el agente gelificante o la dispensación consideras más crítica para obtener placas de calidad y cómo comprobaste que se realizó correctamente?
 
-   [Respuesta del alumnado]
+    Considero más crítico el paso de calcular el agar nutritivo necesario para el volumen que se debe preparar, ya que la consistencia y la gelificación o no dependen de la buena pesada y del cálculo. Si no se realiza de forma correcta luego las placas no quedarán con la consistencia adecuada para sembrar sobre ese medio de cultivo.
+
 
 2. **Interpretación:** ¿Cómo interpretas la presencia de condensación excesiva en la tapa de las placas tras su solidificación, y qué impacto negativo puede tener en el momento de realizar una siembra por extensión o estría?
 
-   [Respuesta del alumnado]
+   Esa condensación excesiva se debe a que al verter el medio de cultivo todavía líquido y no suficientemente frío entra en contacto con las placas frías y se crea vapor de agua que se condensa.
+   Esto puede perjudicar en el momento de realizar una siembra por extensión o estría en que esas gotas de agua caigan sobre las colonias y las disperse, que no se pueda sembrar bien debido a las gotas de agua, y, en general, hace que los resultados no sean fiables.
 
 3. **Conclusiones:** ¿Qué datos mínimos de trazabilidad deben figurar obligatoriamente en el etiquetado de cada placa (o paquete de placas) para garantizar su correcta identificación y control de calidad a largo plazo?
 
-   [Respuesta del alumnado]
+  Los datos mínimos que deben contener son:
+   - Fecha de realización
+   - Nombre del medio de cultivo que contiene
+   - Grupo que lo ha realizado para que cada grupo utilice las suyas en prácticas posteriores
+
 
 4. **Aprendizaje y transferencia:** ¿De qué manera la destreza adquirida en el manejo estéril durante el vertido de placas influirá en la precisión de tus futuras técnicas de inoculación y siembra?
 
-   [Respuesta del alumnado]
-
+Con más práctica podré obtener una destreza a la hora de verter de forma estéril el medio que realice en la placas que será clave para que no se contaminen, que el volumen vertido se aproxime lo máximo a lo que debería ser (3-4 mm de grosor) y para que se de el buen crecimiento de las colonias por otros factores como evitando la condensación de las placas.
+  
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P09` |
-| Fecha | [dd/mm/aaaa] |
-| UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
-| Agrupamiento | [Individual / equipo; especifica] |
-| Medio, fórmula, volumen y número de placas | [Agar nutritivo comercial; fabricante/dosis según etiqueta; 125 mL objetivo; número real de placas] |
-| Componentes, lotes y caducidades relevantes | [Producto en polvo, fabricante, lote, caducidad y dosis consultada] |
+| Fecha | 14/10/2026 |
+| UD / RA / CE | UD3 / RA03 / CE03.a–CE03.h |
+| Agrupamiento | Equipo: Diego Pacheco, Cristina Manzano y Rebeca Vicho |
+| Medio, fórmula, volumen y número de placas | Agar nutritivo comercial; fabricante: ; dosis: 2,87 g; 125 mL objetivo; 4 placas llenas |
+| Componentes, lotes y caducidades relevantes | Agar nutritivo comercial, fabricante: , lote: 111131, caducidad: y dosis consultada: 23 g/l |
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 9] |
 | Interpretación | [Resume o enlaza al apartado 12] |
