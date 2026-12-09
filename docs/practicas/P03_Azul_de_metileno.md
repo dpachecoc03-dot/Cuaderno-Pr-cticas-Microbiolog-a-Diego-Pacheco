@@ -312,12 +312,12 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Agrupamiento |Individual|
 | Modalidad y origen de la muestra o evidencia | Real autorizada. Muestra de fuente urbana |
 | Reactivo y lote o referencia | Colorante azul de metilo. Referencia y lote desconocidos |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 10] |
-| Interpretación | [Resume o enlaza al apartado 13] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Controles | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P03_Azul_de_metileno.md#91-comprobaci%C3%B3n-de-calidad |
+| Resultado | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P03_Azul_de_metileno.md#10-comparaci%C3%B3n-con-la-observaci%C3%B3n-en-fresco-alumnado--rellenable--durante-y-despu%C3%A9s |
+| Interpretación | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P03_Azul_de_metileno.md#13-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s|
+| Incidencias y acciones correctoras | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P03_Azul_de_metileno.md#12-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante |
+| Ruta de residuos aplicada |Todos los residuos al ser clasificados como asimilables a urbanos se desecharon en el contenedor del laboratorio a excepción de los portaobjetos utilizados, desechados en el contenedor de residuos cortopunzantes  |
+| Estado de entrega | pendiente de revisión  |
 
 ## Referencia técnica
 
