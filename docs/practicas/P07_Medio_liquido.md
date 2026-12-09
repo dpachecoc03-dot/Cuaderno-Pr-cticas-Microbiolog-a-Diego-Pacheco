@@ -131,13 +131,14 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Pipeta graduado y prepipeta de pera, vaso de precipitado, probeta, tapones de aluminio y corcholina, tubos de ensayo, gradilla, pipeta Pasteur, varilla agitadora, espátula y vidrio de rejoj |
+| Equipos |  Balanza portátil, autoclave  |
+| Reactivos/materiales | Brain Heart infusion broth, agua destilada y papel aluminio |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Pipeta Pasteur | Asimilables a urbanos |
+| Reactivo BHI | Urbanos o asimilables a los urbanos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -150,7 +151,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 | Cálculos (si procede) | Por la fórmula que aparece en la práctica:*m (g) = C (g/L) * 0,050 L, y sabiendo que la concentración del reactivo BH es 37g/1, la masa de BHI que debemos pesar para realizar una disolución en 50ml (0,051) es de **1,85g* y al utilizar 6 tubos transvasando 8ml de la disolución comprobamos que queda un margen de 2ml sin utilizar (6 * 8 * 48 mL) |
 1 Configuración de equipos (si procede) | La balanza se ha tarado antes de realizar el pesado y se ha utilizado se ha utilizado una pipeta de vidrio graduada de 10ml con prepipeta de pera; el autoclave se han programado 15min a 121°C, que se corresponde con el
 programa 4 ya creado en el autoclave del laboratorio |
-| Características del producto o resultado final | Se han realizado 6 tubos en el que se dispensó 8ml en cada uno, al realizar la disolución de caldo de BHI se observa un líquido de color ocre/marrón claro con olor característico, además, en todo momento se realizó según la etiqueta del fabricante y lo que este indicaba; como se esperaba de la práctica han sobrado 2ml del caldo de BHI, observado por todo el equipo al succionar el sobrante con la pipeta de vidrio. Todos los controles fueron óptimos
+| Características del producto o resultado final | Se han realizado 6 tubos en el que se dispensó 8ml en cada uno, al realizar la disolución de caldo de BHI se observa un líquido de color ocre/marrón claro con olor característico, además, en todo momento se realizó según la etiqueta del fabricante y lo que este indicaba; como se esperaba de la práctica han sobrado 2ml del caldo de BHI, observado por todo el equipo al succionar el sobrante con la pipeta de vidrio. Todos los controles fueron óptimos |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -197,7 +198,7 @@ programa 4 ya creado en el autoclave del laboratorio |
 
 *Figura 4. Soporte, cierres o registro del ciclo autorizado; identifica si realizaste u observaste esta fase.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
+- **Pie del alumnado:**  Se realizó la comprobación del estado del autoclave, y se programó el ciclo específico que se muestra en la imagen adjunta.
 - **Autoría y modalidad:** Compartida con el grupo 
 
 ### Imagen 5 — Caldo BHI final y estado de control
@@ -208,7 +209,7 @@ programa 4 ya creado en el autoclave del laboratorio |
 
 *Figura 5. Tubos de BHI tras el enfriamiento; describe aspecto, integridad y controles realizados o pendientes.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
+- **Pie del alumnado:**  Tras el enfriamiento de los tubos se observa el mismo aspecto de la preparación, siendo homogénea y preservando su integridad. Los controles que se realizaron fueron observan si alcanzó lo programado (15min a 121ºC) y que se retiraran tras enfriarse.
 - **Autoría y modalidad:** Compartida con el grupo 
 Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imágenes para documentar una fase no realizada. Sube cada archivo a la ruta indicada y comprueba la vista previa.
 
@@ -222,44 +223,48 @@ Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imág
 
 Interpreta si el lote de BHI cumple la dosis de su ficha, la preparación de 50 mL, la dispensación de seis tubos de 8 mL y los criterios de homogeneidad, acondicionamiento, identificación y esterilización previstos. Explica qué evidencia sostiene esa valoración, qué resultado dejarías como pendiente hasta completar el control de esterilidad y por qué un medio aparentemente correcto no garantiza por sí solo su aptitud para uso posterior.
 
-[Escribe aquí tu interpretación técnica.]
+El lote estará bien preparado si hemos usado la cantidad de polvo correcta, preparado los 50 mL, repartido 8 mL en cada tubo y esterilizado el caldo correctamente. También hay que comprobar que no tenga grumos y que los tubos estén bien cerrados y etiquetados.
+El control de esterilidad queda pendiente, porque todavía hay que comprobar que no haya contaminación. Aunque el caldo tenga buen aspecto, eso no significa que esté libre de microorganismos y se pueda utilizar con seguridad.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿El resultado obtenido y el procedimiento realizado cumplen el objetivo de obtener un medio de cultivo listo para la inoculación y el cultivo de bacterias? Justifica brevemente tu conclusión.
 
-[Escribe aquí tu conclusión.]
+El resultado obtenido y procedimiento realizado cumplen el objetivo, ya que se ha preparado correctamente el medio de cultivo BHI, quedando listo para su posterior inoculación y crecimiento de bacterias.
+El medio presenta un aspecto adecuado, sin alteraciones visibles, por lo que puede utilizarse para el cultivo bacteriano.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
-
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con cálculos, observaciones o imágenes incluidas en tu cuaderno.
 
-**1. Procedimiento:** ¿Qué precaución específica tomaste al elegir los tapones o cierres de los tubos antes de introducirlos en el autoclave y qué consecuencias de seguridad habría tenido cerrarlos herméticamente?
+*1. Procedimiento:* ¿Qué precaución específica tomaste al elegir los tapones o cierres de los tubos antes de introducirlos en el autoclave y qué consecuencias de seguridad habría tenido cerrarlos herméticamente?
 
-   [Respuesta del alumnado]
+   La precaución que tomé fue observar que fueran compatibles con el autoclave y además al colocarlos en los tubos, comprobar que no estuvieran cerrados herméticamente, lo que supondría la explosión del tubo al cambio de presión en el autoclave.
 
-**2. Interpretación:** El procedimiento indica que no se debe añadir corrector de pH, pero que podría exigirse su comprobación. Si tuvieras que medir el pH del BHI reconstituido, ¿en qué momento exacto del procedimiento descrito lo harías y por qué sería un error medirlo *después* de que los tubos salgan del autoclave?
+*2. Interpretación:* El procedimiento indica que no se debe añadir corrector de pH, pero que podría exigirse su comprobación. Si tuvieras que medir el pH del BHI reconstituido, ¿en qué momento exacto del procedimiento descrito lo harías y por qué sería un error medirlo después de que los tubos salgan del autoclave?
 
-   [Respuesta del alumnado]
+   Lo mediría justo en el paso 6. "Comprueba la disolución y el aspecto conforme a la ficha. No añadas corrector de pH: ya está incorporado. Si se exige comprobar el pH, sigue la indicación docente y registra el resultado". Medir el pH después de que los tubos salgan del autoclave sería un error puesto que debido al calor el pH varía y no sería el que queremos medir.
 
-**3. Conclusiones:** Si dentro de unos días observaras que uno de los tubos almacenados presenta turbidez sin haber sido inoculado por nadie, ¿qué fallo en el procedimiento, material o equipo deducirías que ha ocurrido?
+*3. Conclusiones:* Si dentro de unos días observaras que uno de los tubos almacenados presenta turbidez sin haber sido inoculado por nadie, ¿qué fallo en el procedimiento, material o equipo deducirías que ha ocurrido?
 
-   [Respuesta del alumnado]
+   Sin explicación más allá del razonamiento propio, diría que ha sido un error en la pesada del reactivo BHI o no comprobar si los tapones estaban bien cerrados.
 
-**4. Aprendizaje y transferencia:** Imagina que en un laboratorio real te piden escalar esta preparación para hacer 150 tubos de 8 mL de BHI. ¿Cómo modificarías tus cálculos iniciales de masa y volumen total (incluyendo un margen de seguridad proporcional)?
+*4. Aprendizaje y transferencia:* Imagina que en un laboratorio real te piden escalar esta preparación para hacer 150 tubos de 8 mL de BHI. ¿Cómo modificarías tus cálculos iniciales de masa y volumen total (incluyendo un margen de seguridad proporcional)?
 
-   [Respuesta del alumnado]
+   Según la fórmula que utilizamos al principio, *m (g) = C (g/L) × 0,050 L*, y si para 6 tubos hicimos 50ml, solo haría falta realizar una regla de 3 básica (si para 6 tubos hemos realizado 50ml, para 150 tubos necesitaríamos x ml).
+   Resolviendo esta regla de 3 nos da que x = 1250 ml (1,25 l)
+   Ahora sustituyendo en la ecuación: m (g) = 37 x 1,25; m = *46,25 g de BHI*
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
-| Identificador de práctica | `P07` |
-| Fecha | [dd/mm/aaaa] |
-| UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
-| Agrupamiento | [Individual / equipo; especifica] |
-| Medio, dosis y preparación | [BHI: fabricante/referencia, dosis de etiqueta, masa calculada/pesada y preparación de 50 mL] |
-| Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
+| Identificador de práctica | P07 |
+| Fecha | 07/10/2026 |
+| UD / RA / CE | UD3 / RA03 / CE03.a–CE03.h |
+| Agrupamiento | Equipo: Diego Pacheco, Rebeca Vicho, Paula Escobar, Miriam García, Ariadna Seguro y Cristina Manzano. |
+| Medio, dosis y preparación | BHI: fabricante: Pronadisa Laboratorios Conda S.A., dosis de etiqueta: 37g/l, masa calculada/pesada: 1,85g y preparación de 50 mL: medir en una probeta 50ml de agua destilada, enrasar con una pipeta Pasteur, verter el agua en un vaso de precipitado y calentar. Depositar la masa del reactivo ya pesado en el vaso de precipitado y disolver con una varilla de vidrio. |
+| Dispensación y esterilización | Seis tubos: 8ml en cada tubo, rotulado con el número del grupo, solución y fecha, ciclo de autoclave 15min a 121ºC, sin incidencias detectadas y controles correctos |
+| Componentes, lotes y caducidades relevantes | Reactivo BHI con lote 608301 y caducidad 08/2020 |
 | Componentes, lotes y caducidades relevantes | [Completa] |
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 9] |
