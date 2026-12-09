@@ -131,9 +131,9 @@ El guion de práctica aportado por el profesorado, *P1_Observación de agua esta
 - **Nombre y apellidos:** Diego Pacheco Calderón
 - **Fecha real de realización:** [24/09/2026]
 - **Grupo:** [2ºLCB]
-- **Pareja de trabajo, si procede:** [Trabajo individual]
-- **Rol o tarea principal que realizaste:** [Observar muestra en microscópio]
-- **Modalidad realmente realizada:** [Observar agua estancada mediante un microscópio]
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Observar muestra en microscópio
+- **Modalidad realmente realizada:** Observar agua estancada mediante un microscópio
 - **Código o descripción de la muestra/material docente:** Agua de la fuente de Santa Eulalia
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -141,17 +141,16 @@ El guion de práctica aportado por el profesorado, *P1_Observación de agua esta
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Agua estancada de la fuente de Santa Eulalia] |
-| Estado del portaobjetos y cubreobjetos | [] |
-| Material y equipo efectivamente utilizados | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
-| Medidas de seguridad aplicadas | [Completa] |
-
+| Autorización o modalidad segura de la muestra | Agua estancada de la fuente de Av. Mártir Santa Eulalia |
+| Estado del portaobjetos y cubreobjetos | Perfecto estado |
+| Material y equipo efectivamente utilizados | Papel de filtro, EPI (guantes y bata), pipeta Pasteur, microscopio, portaobjetos, cubreobjetos |
+| Aumento(s) utilizado(s) | x4, x10, x40 |
+| Medidas de seguridad aplicadas | Higiene de manos antes y después de la práctica, utilización de EPI, utilización de papel de filtro para evitar salpicaduras en la mesa de derrames |
 ### 8.2 Hipótesis u observación inicial
 
 Antes de observar, indica qué esperas encontrar o qué características crees que podrían ser relevantes para la muestra. Si trabajaste con material docente o un vídeo, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+No espero encontrar ningún microorganismo vivo, ya que se trata de un agua tratada, pero sí espero ver artefactos irrelevantes para la muestra y otros cuerpos más relevantes.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -159,27 +158,22 @@ Antes de observar, indica qué esperas encontrar o qué características crees q
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Preparación limpia y sin burbujas que impidan la lectura | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Campo observado de forma sistemática | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Movimiento diferenciado de corrientes o artefactos | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-
+| Preparación limpia y sin burbujas que impidan la lectura | Se observa una preparación limpia sin salpicaduras y con una burbuja | Parcialmente | Se han creado burbujas al colocar el cubreobjetos sobre la muestra (gota de agua) |
+| Enfoque e iluminación adecuados | El enfoque es exitoso y la iluminación era la adecuada | Sí | Tras adecuar el enfoque con el macrómetro y posteriormente con el micrómetro resultó exitoso, al igual que la iluminación después de regularla para crear contraste |
+| Campo observado de forma sistemática | Se observa un campo limpio, con algunos cuerpos no reconocidos | Parcialmente | No se observan microorganismos vivos, sino cuerpos no reconocidos que no tienen interés para la práctica|
+| Movimiento diferenciado de corrientes o artefactos | Se observan artefactos como burbujas|Sí |Se creó una burbuja que podía observarse al microscopio y dificultaba la vista del campo en el microscopio |
 ### 9.2 Registro de hallazgos
 
 | Hallazgo | Preparación utilizada | Morfología, tamaño relativo y disposición | ¿Se observó movimiento? | Interpretación inicial |
 |---|---|---|---|---|
-| [Hallazgo 1] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 2] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 3] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 4] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 5] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 6] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
+| Artefactos | Sin concentración | | No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
+| Artefactos | Concentrada | | No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
 
 ### 9.3 Resultado principal
 
 Resume los hallazgos más relevantes y especifica qué resultado procede de observación real, preparación segura, imagen docente o vídeo.
 
-[Escribe aquí el resultado principal.]
+No se observan hallazgos con importancia/relevancia, esto se debe seguramente a la muestra que no tiene carga biológica.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -189,90 +183,90 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 - **Archivo previsto:** `../assets/P02/01_preparacion_sin_concentracion.jpg`
 - **Texto alternativo:** Preparación húmeda directa de la muestra de agua estancada sobre el portaobjetos.
-- **Pie de foto:** [Describe el depósito de la gota y la colocación del cubreobjetos; indica el origen autorizado de la muestra.]
+- **Pie de foto:** Con una pipeta Pasteur se cogió agua del recipiente con la muestra y, en el centro del portaobjetos se depositó una pequeña gota de agua, cubierta posteriormente con el cubreobjetos que se coloca apoyando por un lado a unos 45º y dejarlo caer sobre la gota de agua, evitando así la formación de salpicaduras y/o burbujas. La muestra ha sido obtenida de una fuente urbana.
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 2 — Campo microscópico de la preparación sin concentración
 
 - **Archivo previsto:** `../assets/P02/02_campo_sin_concentracion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación directa con un hallazgo señalado.
-- **Pie de foto:** [Describe el hallazgo y registra el aumento utilizado; evita una identificación no confirmada.]
+- **Pie de foto:**  No se ha conseguido identificar ningún cuerpo o microorganismo.
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 3 — Centrifugación de la muestra
 
 - **Archivo previsto:** `../assets/P02/03_centrifugacion.jpg`
 - **Texto alternativo:** Tubos cerrados y equilibrados en la centrífuga durante la preparación concentrada autorizada.
-- **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
+- **Pie de foto:** Se ha usado una centrifugadora de mesa programada a 2300 rpm durante 3 minutos.
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 4 — Campo microscópico de la preparación concentrada
 
 - **Archivo previsto:** `../assets/P02/04_campo_concentrado.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación obtenida tras centrifugación con un hallazgo señalado.
-- **Pie de foto:** [Describe el hallazgo y registra el aumento; indica que procede de la preparación concentrada.]
+- **Pie de foto:** Aunque se observan más cuerpos que en el agua sin centrifugar, sigue sin ser reconocido ningún cuerpo.
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 5 — Limpieza del puesto y eliminación de residuos
 
 - **Archivo previsto:** `../assets/P02/05_limpieza_y_residuos.jpg`
 - **Texto alternativo:** Puesto de trabajo limpio y residuos de la práctica separados según la ruta del centro.
-- **Pie de foto:** [Describe la limpieza realizada y la ruta de eliminación aplicada; no fotografíes datos personales.]
+- **Pie de foto:** Tras finalizar la práctica, los portaobjetos se eliminaron en el contenedor de residuos cortopunzantes, mientras que la pipeta Pasteur y el papel de filtro de eliminaron en el contenedor de residuos asimilables a urbanos, el microscopio se colocó en su lugar y, finalmente, la muestra de agua se guardó para seguir haciendo prácticas.
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| Recoger agua de una fuente en vez de otro sitio || Agua de fuentes urbanas esta tratada | Observar esa muestra sabiendo que no iba a encontrar microorganismos vivos | Sí |
+| Volumen distinto en la centrifugación | Cambio de procedimiento | Cambiar en el protocolo el volumen que centrifugar | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los hallazgos usando las características observadas, los controles de calidad y las evidencias visuales. Distingue con claridad entre una identificación orientativa, una hipótesis y una conclusión que no puede sostenerse con la información disponible. Explica también si el movimiento observado podría deberse a corrientes, vibración o movimiento browniano.
 
-[Escribe aquí tu interpretación técnica.]
+Los hallazgos encontrados no se identifican como microorganismos, solo ha sido posible la observación de artefactos debido al origen de la muestra (agua de fuente urbana, es decir, agua tratada).
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y registrar una muestra en fresco. Explica qué evidencias sostienen tu conclusión y qué limitaciones tuvo la práctica o el material utilizado.
 
-[Escribe aquí tu conclusión.]
+El objetivo de la práctica ha sido alcanzado, ya que, apoyándome en las evidencias visuales entregadas se puede observar que la preparación de la muestra para su posterior observación al microscopio se realizó de forma correcta al igual que la parte de observación, ya que aunque la imagen 4 puede observarse borrosa, el campo no lo estaba, como bien se indica en el apartado 9.1. Finalmente, todo fue debidamente registrado durante la práctica, ya que fui rellenando este documento a la vez que trabajando.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
 
 1. **Procedimiento:** ¿Qué decisión durante la preparación influyó más en la calidad de la observación microscópica y cómo comprobaste su efecto?
-
-   [Respuesta del alumnado]
-
+  Lo más importante fueron 2 factores: la disposición del cubreobjetos sobre la gota de muestra (si está de forma adecuada no se crean burbujas y deja observar más fácilmente la muestra) y el contraste en el microscopio (la intensidad de la luz es esencial para que se puedan ver mejor las estructuras en el campo del microscopio)
 2. **Interpretación:** ¿Qué indicios utilizaste para decidir si el desplazamiento observado era movilidad propia, una corriente o un artefacto? ¿Qué información adicional necesitarías para afirmarlo con mayor seguridad?
 
-   [Respuesta del alumnado]
+   En mi caso no observé ningún movimiento, ya que no encontré ni artefactos que se movieran ni microorganismos vivos.
 
 3. **Conclusiones:** ¿Cuál de tus evidencias —registro, fotografía o esquema— respalda mejor la conclusión principal? Explica también una limitación de esa evidencia.
 
-   [Respuesta del alumnado]
+   Lo que mejor respalda la conclusión principal es el registro, ya que, aunque en las imágenes es más visual no respaldan totalmente la conclusión al hacerlas rápido o pensando solo en captar la imagen que se pide en el cuaderno de la práctica. Por lo tanto, el registro, es el mejor comprobante de la práctica.
+Aun así, esta evidencia tiene un defecto, la esquematización del mismo, ya que no se puede exponer todo de forma extendida.
 
 4. **Aprendizaje y transferencia:** ¿Qué mejorarías en una próxima observación en fresco y cómo aplicarías ese aprendizaje a una tinción o a otra técnica microscópica?
 
-   [Respuesta del alumnado]
+  Coger una muestra diferente en la que pueda observar más cosas.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | [26/09/2026] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a, CE02.c, CE02.f, CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Materiales o lotes relevantes | [Completa o escribe “No aplicaba”] |
-| Controles | [Resume o enlaza al apartado 9.1] |
+| Agrupamiento | Individual |
+| Modalidad y origen de la muestra o evidencia | Agua fuente de santa eulalia |
+| Materiales o lotes relevantes | No aplicaba |
+| Controles | | |
 | Resultado | [Resume o enlaza al apartado 9.3] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos aplicada | | Los portaobjetos se desecharon en el contenedor para residuos cortopunzantes, la muestra líquida sobrante se eliminó por el desagüe mientras corre agua del grifo y las pipetas Pasteur, recipientes donde estaban contenidas las muestras, los guantes y el papel absorbente tras desinfectar la zona de trabajo se eliminaron en el contenedor de residuos asimilables a urbanos |
+| Estado de entrega | pendiente de revisión /|
 
 ---
 
