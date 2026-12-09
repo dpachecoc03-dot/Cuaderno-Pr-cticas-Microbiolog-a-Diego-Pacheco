@@ -166,8 +166,8 @@ No espero encontrar ningún microorganismo vivo, ya que se trata de un agua trat
 
 | Hallazgo | Preparación utilizada | Morfología, tamaño relativo y disposición | ¿Se observó movimiento? | Interpretación inicial |
 |---|---|---|---|---|
-| Artefactos | Sin concentración | | No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
-| Artefactos | Concentrada | | No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
+| Artefactos | Sin concentración |  No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
+| Artefactos | Concentrada |  No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
 
 ### 9.3 Resultado principal
 
