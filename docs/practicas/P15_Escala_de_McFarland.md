@@ -320,7 +320,10 @@ Redacta una interpretación breve y fundamentada:
 3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
 4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
 
-
+1. **Gradiente de turbidez:** De acuerdo con las proporciones de la escala de McFarland (de `0,05 mL` a `0,9 mL` de disolución de cloruro de bario dihidratado al `1,175 % p/v` y de `9,95 mL` a `9,1 mL` de disolución de ácido sulfúrico al `1 % p/v` hasta completar `10 mL` por tubo), la intensidad de turbidez esperada aumenta de forma progresiva desde el nivel `0,5` hasta el `9` por la formación de sulfato de bario en suspensión. No obstante, en la sesión real no se pudo completar la observación visual del gradiente final en los tubos por falta de tiempo (apartado 10, Imagen 5).
+2. **Trazabilidad de etiquetas y volúmenes:** La correspondencia entre los diez niveles (`0,5` y `1`–`9`), los volúmenes registrados en la tabla y el volumen total de `10 mL` por tubo permite relacionar cada posición de la serie con su composición teórica, siempre que la rotulación de los tubos y el registro de volúmenes dispensados se mantengan vinculados sin ambigüedad.
+3. **Limitaciones de la descripción visual y no equivalencia bacteriana:** La evaluación visual de la turbidez es cualitativa y subjetiva; depende de la iluminación, del fondo, de la homogeneización de la suspensión y del observador. Además, en esta práctica se ha generado únicamente un precipitado químico de sulfato de bario sin emplear microorganismos, por lo que esta turbidez no equivale a una concentración bacteriana ni informa sobre viabilidad celular, pureza o recuento microbiano.
+4. **Incidencias y desviaciones:** Durante la preparación se produjo un derrame de la disolución de cloruro de bario, que se comunicó al profesor Antonio Paredes de la Sal, se limpió y desinfectó la zona y se volvió a preparar la disolución sin impacto en el resultado final (apartado 11). Sin embargo, la falta de tiempo impidió observar el resultado final del gradiente en la serie completa, lo que limita la constatación visual directa del producto terminado frente a lo previsto en el protocolo.
 
 > **Recordatorio.** En esta práctica no se preparó un inóculo. La serie obtenida no confirma pureza, viabilidad ni número de microorganismos y no debe describirse como una medición bacteriana.
 
@@ -332,8 +335,7 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si la preparación y el gradiente obtenido cumplen el objetivo de elaborar la escala. Apoya tu conclusión en cómo se siguió el procedimiento y en el resultado observado; no repitas cálculos, volúmenes ni registros ya anotados.
 
-[Escribe aquí]
-
+La preparación permitió ejecutar la fase de cálculo y formulación de la escala de McFarland siguiendo las pautas establecidas y bajo la supervisión docente, aunque el cumplimiento del objetivo queda condicionado en su cierre por la falta de tiempo para observar el gradiente final en la serie completa. Durante la sesión se aplicaron las medidas de control y gestión de residuos previstas, y el derrame ocurrido con la disolución de cloruro de bario se atendió de inmediato mediante limpieza, aviso al profesorado y repetición de la disolución sin comprometer el planteamiento técnico. En conjunto, la secuencia de trabajo resultó coherente con el procedimiento de preparación química de patrones, quedando pendiente únicamente la constatación visual directa de la serie terminada para cerrar por completo la evaluación del resultado.
 ---
 
 ## 14. Reflexión profesional
@@ -342,19 +344,20 @@ Redacta una interpretación breve y fundamentada:
 
 1. **Procedimiento.** ¿Cómo se prepara la serie de patrones de esta práctica y en qué se diferencia de una dilución seriada usada en una técnica de recuento?
 
-   [Respuesta]
+   La serie de patrones se prepara preparando previamente dos disoluciones madre (110 mL de ácido sulfúrico al 1 % p/v a partir de una solución al 25 % y 6 mL de cloruro de bario dihidratado al 1,175 % p/v pesando 0,0705 g) y mezclando en diez tubos independientes distintos volúmenes crecientes de cloruro de bario (de 0,05 mL a 0,9 mL) con volúmenes decrecientes de ácido sulfúrico (de 9,95 mL a 9,1 mL) hasta completar 10 mL en cada tubo. Se diferencia de una dilución seriada de recuento en que aquí no se transfiere una alícuota de un tubo al siguiente para reducir progresivamente la concentración de un cultivo, sino que se dosifican proporciones directas de dos reactivos químicos en cada tubo para provocar un precipitado de sulfato de bario en suspensión.
 
 2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
 
-   [Respuesta]
+   El gradiente aporta una referencia visual y aproximada de distintos niveles de opacidad o turbidez química (desde el nivel 0,5 hasta el 9), útil como patrón comparativo. Sin embargo, no aporta ninguna información biológica real: no determina la concentración exacta de bacterias, no distingue entre células vivas (viables) y muertas, ni confirma la pureza o identidad de un cultivo microbiano.
 
 3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
 
-   [Respuesta]
+   Es fundamental para garantizar la trazabilidad de cada patrón, evitar confusiones durante el pipeteo y asegurar que el gradiente resultante corresponda exactamente con las proporciones establecidas en el protocolo. Antes de preparar la serie, se comprobó en la verificación inicial que se disponía de los diez tubos de vidrio necesarios, se rotularon previamente con los niveles del 0,5 al 9, se ordenaron en la gradilla siguiendo la secuencia de la tabla y se verificó que los volúmenes asignados a cada tubo sumaran exactamente 10 mL.
 
 4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
 
-   [Respuesta]
+   El ácido se añade lentamente sobre el agua porque su hidratación es una reacción fuertemente exotérmica; si se añadiera agua sobre el ácido concentrado, el calor generado podría provocar una ebullición brusca y proyecciones corrosivas. Para prevenir salpicaduras y exposición se utilizó bata de laboratorio abrochada y guantes de protección adecuados, trabajando bajo la supervisión directa del profesor Antonio Paredes de la Sal, midiendo el reactivo con precisión mediante una pipeta de vidrio graduada con prepipeta de cremallera y enjuagando la pipeta en un vaso de precipitados con agua destilada antes de su lavado y gestión como residuo químico.
+
 
 ---
 
