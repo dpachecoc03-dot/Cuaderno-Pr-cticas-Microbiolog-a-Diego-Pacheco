@@ -142,32 +142,31 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Muestra autorizada / preparación docente teñida / imagen o vídeo / otra; descríbela]
-- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
-- **Reactivo utilizado:** [Nombre, concentración indicada por el centro, lote o referencia si procede]
-
+- **Nombre y apellidos:** Diego Pacheco Calderón
+- **Fecha real de realización:** 01/09/2026
+- **Grupo:** 2ºLCB
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:**  Observar tinción de la muestra al microscópio
+- **Modalidad realmente realizada:**  preparación docente teñida
+- **Código o descripción de la muestra/material docente:** Tinción de azul de metileno ya preparada en el laboratorio
+- **Reactivo utilizado:** Azul de metileno al 5%
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 8.1 Verificación previa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
-| FDS y estado del reactivo | [Completa] |
-| EPI y medidas de seguridad aplicadas | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
+| Autorización o modalidad segura de la muestra | Práctica autorizada. Tinción de agua con azul de metileno y observación al microscopio |
+| FDS y estado del reactivo | FDS (https://labbox.es/wp-content/uploads/FDS/SDS_ES_10310.pdf) ; no se sabe si el reactivo está en buenas condiciones, ya que hemos utilizado un recipiente que contiene azul de metileno preparado para su uso en el que no se observa más que su nombre como identificación |
+| EPI y medidas de seguridad aplicadas | Guantes y bata de laboratorio, desinfección del puesto de trabajo, utilización de una pipeta Pasteur para cada paso y papel de filtro para trabajar sobre este |
+| Estado del portaobjetos y cubreobjetos | Correcto |
+| Aumento(s) utilizado(s) | 4x, 10x, 40x |
 
 ### 8.2 Hipótesis de comparación
 
 Antes de observar, indica qué diferencia esperas encontrar entre la preparación en fresco de P02 y la preparación teñida con azul de metileno. Si trabajaste con una imagen o preparación docente, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis.]
+Espero poder observar más cosas que en la práctica 2 gracias a la tinción de la muestra.
 
 ## 9. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -175,35 +174,37 @@ Antes de observar, indica qué diferencia esperas encontrar entre la preparació
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Reactivo correctamente identificado y apto para uso | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Preparación sin burbujas o artefactos limitantes | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Contraste suficiente para la observación | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Gestión correcta de residuos y limpieza | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Reactivo correctamente identificado y apto para uso | El reactivo se identificó lo que era, pero no sigue todos los protocolos para que esté bien identificado, aunque sí es apto para su uso | No | El reactivo debería haber sido preparado en la práctica o, si ya estaba listo, que estuviera bien identificado con la fecha en la que se hizo, lote, nombre del producto... Sin embargo, es apto para utilizarlo en la práctica según nos lo indicó el profesor |
+| Preparación sin burbujas o artefactos limitantes | En la preparación para la observación de la muestra sin centrifugación se crearon burbujas | No | Debido a la mala colocación del cubreobjetos sobre la preparación se formaron burbujas que luego dificultaron la observación al microscopio |
+| Contraste suficiente para la observación | El contraste del microscopio para la observación fue correcto | Sí | Regulando la fuente de luz del microscopio pude regular el contraste en el que mejor se observan las estructuras teñidas de la muestra |
+| Enfoque e iluminación adecuados | Se consiguió un buen enfoque empezando por el objetivo 4x, hasta el 40x. También hubo buena iluminación de la preparación | Sí | El enfoque e iluminación logrados hicieron el trabajo de observación más fácil, haciendo que todo se viera nítido |
+| Gestión correcta de residuos y limpieza | Los residuos se eliminaron según la ruta de gestión de residuos del centro | Sí | El residuo líquido de las muestras se desecharon por el desagüe dejando el agua del grifo correr, las pipetas Pasteur y el papel de filtro se desecharon en el contenedor de asimilables a urbanos, las preparaciones realizadas en portaobjetos se eliminaron en el contenedor de residuos cortopunzantes y, finalmente, el microscopio se colocó en su lugar y se desinfectó toda la zona con alcohol al 70% |
 
 ### 9.2 Registro de hallazgos
 
 | Campo o elemento observado | Aspecto tras la tinción | ¿Qué detalle permite apreciar? | Limitación o duda |
 |---|---|---|---|
-| [Observación 1] | [Completa] | [Completa] | [Completa] |
-| [Observación 2] | [Completa] | [Completa] | [Completa] |
-| [Observación 3] | [Completa] | [Completa] | [Completa] |
-
+| Detritus orgánico, flóculos de materia orgánica, restos celulares y agregados bacterianos o biopelícula desprendida. | Agregados y partículas teñidas de azul-violeta oscuro | Los grumos más grandes tienen aspecto irregular, típico de restos y flóculos | No hay |
+| Bacterias sueltas | Puntos muy pequeños aislados | - | A 40x las bacterias individuales están en el límite de resolución, así que no se pueden afirmar con seguridad. |
+| Fragmento de fibra, un resto de alga o un microorganismo/protozoo deformado | Estructura curvada con una "C" azul oscura. | Pequeña partícula o célula teñida con un filamento fino curvo asociado. | Con esta imagen no se puede determinar. |
+| Fibras o restos vegetales o algún contaminante. | Fragmentos rosados/magenta. | - | El azul de metileno puede dar metacromasia (tonos rosados o púrpuras) en ciertos materiales, como gránulos, mucílago o restos. |
+| Fibras textiles, celulosa o hifas/restos filamentosos, comunes en agua urbana. | Filamentos finos y oscuros. | - | No hay. |
 ## 10. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 | Aspecto comparado | P02 — Observación de agua estancada mediante preparación en fresco | P03 — Tinción vital directa / preparación concentrada teñida | Interpretación de la diferencia |
 |---|---|---|---|
-| Contraste | [Completa] | [Completa] | [Completa] |
-| Morfología o detalles visibles | [Completa] | [Completa] | [Completa] |
-| Movimiento observado (solo modalidad sin centrifugación) | [Completa] | [Completa] | [Completa] |
-| Facilidad de observación | [Completa] | [Completa] | [Completa] |
-| Limitaciones | [Completa] | [Completa] | [Completa] |
+| Contraste | Contraste correcto | Buen contraste | Aunque ambos contrastes fueron óptimos, en la P03 se vieron mejor las estructuras |
+| Morfología o detalles visibles | Pocos detalles visibles | Muchos detalles visibles y mejor identificación de morfologías | En la P03 aparecieron más elementos visibles gracias a la tinción, sobre todo tras la centrifugación |
+| Movimiento observado (solo modalidad sin centrifugación) | Sin movimiento observado | Sin movimiento observado | Al no haber microorganismos vivos en ninguna práctica se observó movimiento |
+| Facilidad de observación | Buen enfoque, iluminación y contraste, pero pocas estructuras visibles | Buen enfoque, iluminación y contraste además de estructuras observables | Al estar la preparación teñida se pudieron observar mejor distintas estructuras |
+| Limitaciones | Al proceder la muestra de agua tratada no contenía muchos cuerpos visibles para optimizar la práctica | Aun la procedencia del agua se observó estructuras distintas e interesantes | Una vez más la tinción ha facilitado la observación de cuerpos |
 
 ### Resultado principal
 
 Resume qué aportó la tinción a la observación y qué información debe interpretarse con cautela. Indica expresamente si el resultado procede de una ejecución propia, una preparación docente o material audiovisual.
 
-[Escribe aquí el resultado principal.]
+Al haber realizado anteriormente una observación al microscopio óptico de una muestra de agua contaminada sin tinción se resume que, al teñir la misma muestra que en la práctica mencionada, se identifican más cuerpos extraños y se observan mejor sus morfologías, facilitando su encuentro e identificación.
+Hay que prestar especial atención a la hora de preparar la tinción, ya que es 1:1 (1 gota de azul de metileno y 1 gota de la muestra de agua), sin embargo, la gota de azul de metileno debe ser pequeña y luego esparcirla de forma circular para que se mezcle con la gota de muestra. Si no se hace de la manera adecuada y se deposita, por ejemplo, mucho colorante luego al observarse al microscopio habrá artefactos producto de exceso de colorante.
 
 ## 11. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -215,97 +216,102 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 - **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
 - **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.
-- **Pie de foto:** [Describe la pesada y preparación de la solución; registra la concentración final indicada en la etiqueta.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** Colorante ya preparado.
+- **Control de seguridad o calidad visible:** Recipiente con cierre hermético, papel de filtro, utilización de guantes.
+- **Autoría:** Propia 
 - **Imagen del alumnado:** [Añadir aquí después de la práctica o escribe «No aplica» si no preparaste la solución.]
 
 ### Imagen 2 — Proceso de tinción
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
 - **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.
-- **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
-- **Medida de seguridad o calidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** Se deposita una gota de la muestra de agua en el centro del portaobjetos con una pipeta Pasteur, luego con un  pipeta Pasteur nueva se deposita una gota pequeña de azul de metileno sobre la gota de agua, con la misma pipeta Pasteur se mezcla suavemente y quedando en el centro del portaobjetos la gota de colorante con la de agua. Finalmente se cubre con un cubreobjetos y se elimina el exceso de preparación con papel absorbente sin presionarlo sobre los bordes del cubreobjetos.
+- **Medida de seguridad o calidad que demuestra:** Guantes, material estéril, papel de filtro.
+- **Autoría:** Propia 
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 3 — Campo microscópico teñido sin centrifugación
 
 - **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.
-- **Pie de foto:** [Describe el campo y registra el aumento utilizado.]
-- **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** Campo observado con microscopio con aumento x40
+- **Rasgo observado y limitación:** No se observan rasgos relevantes para identificación. La mayor limitación es que existe poca concentración de partículas.
+- **Autoría:** Propia
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 4 — Proceso de centrifugación
 
 - **Archivo previsto:** `../assets/P03/04_proceso_centrifugacion.jpg`
 - **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.
-- **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó centrifugación.]
+- **Pie de foto:** Utilizamos la centrifugadora de mesa programada 5 min a 2000 rpm
+- **Control de seguridad o calidad visible:** Tubos compensados y bien cerrados, centrifugadora con controles óptimos y estructura correcta.
+- **Autoría:** Propia 
+- **Modalidad no realizada:** No aplica
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
 - **Archivo previsto:** `../assets/P03/05_campo_tenido_con_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.
-- **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
-- **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó esta preparación.]
+- **Pie de foto:** Campo observado con microscopio con aumento x40
+- **Rasgo observado y limitación:** No permite observar la movilidad y puede crear artefactos con mayor facilidad.
+- **Autoría:** Propia
+- **Modalidad no realizada:** No aplica
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |-|-| No |
 
 ## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-[Escribe aquí tu interpretación técnica.]
+En la muestra teñida con azul de metileno sin centrifugar no se observaron hallazgos relevantes. En cambio, tras centrifugarla y teñirla con el mismo colorante, sí se apreciaron algunas estructuras, aunque varias quedaron sin confirmar debido a la escasa calidad de la imagen y a la falta de mayor aumento. Aunque el colorante generó pocos artefactos, la tinción por sí sola no permite una identificación definitiva, ya que los elementos del campo no se distinguen con claridad y aún no se cuenta con la experiencia necesaria para interpretarlos. A diferencia de la práctica 02, en la que no hubo hallazgos relevantes, aquí el uso de la tinción permitió localizar un mayor número de elementos.
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y comparar la tinción vital directa con azul de metileno. Si realizaste la ruta centrifugada, describe por separado la preparación concentrada y teñida, y menciona sus límites. Sustenta tu conclusión con evidencias concretas.
 
-[Escribe aquí tu conclusión.]
-
+El objetivo se cumplió al ejecutar la preparación y la observación según el protocolo. La observación microscópica presentó buena nitidez y permitió diferenciar la tinción vital directa con azul de metileno antes y después de la centrifugación, con mayor concentración celular o de partículas en la muestra centrifugada.
+Siguiendo lo descrito en apartados anteriores, de la muestra centrifugada se extrae una gota del sedimento que permite observar más estructuras identificables.
+Su principal limitación es la dependencia de centrífuga, lo que prolonga el procedimiento frente al método inicial.
 ## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
 
 1. **Procedimiento:** Al preparar o recibir la solución de azul de metileno al 0,5 % p/v, ¿qué comprobaste sobre la pesada, el volumen final de 100 mL, la etiqueta y la FDS? Si no la preparaste, indica quién proporcionó la solución y qué verificaste antes de usarla.
 
-   [Respuesta del alumnado]
+   No se realizó la solución de azul de metileno. Se proporcionó del laboratorio y se verificó que estuviera en buen estado y bien conservada.
+
 
 2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
-   [Respuesta del alumnado]
+  
+   Existe una notable diferencia entre el campo teñido directo y el campo teñido tras la centrifugación, haciendo más fácil la identificación o el encuentro de hallazgos.No se observó movilidad ni viabilidad en ninguno de los dos campos.
 
 3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   [Respuesta del alumnado]
+  La información más relevante que aporta la observación en fresco de la P02 es la visualización de la movilidad e integridad de microorganismos, aunque en mi caso no se observara, y la muestra teñida permite observar la morfología de los hallazgos que puedan ser observados.
+   La que mejor permitió describir los rasgos observados fue la teñida, principalmente porque el la P02 no se detectaron hallazgos. Además, la muestra centrifugada y teñida permite obtener una mayor concentración de hallazgos y, con ello, una mejor identificación de los elementos en el campo que se observa al microscopio.
 
 4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
-   [Respuesta del alumnado]
+    Para observar microorganismos vivos y su movimiento elegiría la muestra sin tinción y sin centrifugar para no interferir en la movilidad de estos.
+   Si es para observar la morfología de microorganismos me decantaría por la muestra teñida sin centrifugar, ya que la centrifugada creo que puede interferir en el resultado o modificar alguna estructura.
 
 ## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | [01/09/2026] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Reactivo y lote o referencia | [Completa] |
+| Agrupamiento |Individual|
+| Modalidad y origen de la muestra o evidencia | Real autorizada. Muestra de fuente urbana |
+| Reactivo y lote o referencia | Colorante azul de metilo. Referencia y lote desconocidos |
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 10] |
 | Interpretación | [Resume o enlaza al apartado 13] |
