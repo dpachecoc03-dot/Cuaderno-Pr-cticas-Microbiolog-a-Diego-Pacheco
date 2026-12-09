@@ -261,7 +261,7 @@ Aun así, esta evidencia tiene un defecto, la esquematización del mismo, ya que
 | Agrupamiento | Individual |
 | Modalidad y origen de la muestra o evidencia | Agua fuente de santa eulalia |
 | Materiales o lotes relevantes | No aplicaba |
-| Controles | | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P02_Observacion_en_fresco.md#91-comprobaci%C3%B3n-de-calidad-de-la-preparaci%C3%B3n|
+| Controles |  https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P02_Observacion_en_fresco.md#91-comprobaci%C3%B3n-de-calidad-de-la-preparaci%C3%B3n|
 | Resultado | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P02_Observacion_en_fresco.md#93-resultado-principal |
 | Interpretación | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P02_Observacion_en_fresco.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s |
 | Incidencias y acciones correctoras | https://github.com/dpachecoc03-dot/Cuaderno-Pr-cticas-Microbiolog-a-Diego-Pacheco/blob/main/docs/practicas/P02_Observacion_en_fresco.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante |
