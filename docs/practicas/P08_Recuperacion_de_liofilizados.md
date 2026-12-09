@@ -121,14 +121,14 @@ Esta alternativa resulta útil si se quiere reservar parte del liófilo seco par
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja o equipo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad y ruta realmente realizadas:** [Ejecución real supervisada, ruta A o B / demostración parcial / práctica detenida antes de abrir; especifica]
-- **Referencia de vial, registro o caso docente:** [Completa con el código autorizado; no incluyas datos sensibles]
-- **Responsable que autorizó y supervisó la ejecución:** [Completa]
+- **Nombre y apellidos:**  Diego Pacheco Calderón
+- **Fecha real de realización:** 28/10/2026
+- **Grupo:** 2º LCB
+- **Pareja o equipo, si procede:** Diego Pacheco, Miriam García, Paula Escobar, Ariadna Seguro y Rebeca Vicho.
+- **Rol o tarea principal que realizaste:** Realización de cultivo de Staphylococcus Epidermitis en caldo de cultivo BHI.
+- **Modalidad y ruta realmente realizadas:** Ejecución real supervisada; el profesor estaba pendiente mientras se realizaban los cultivos.
+- **Referencia de vial, registro o caso docente:** Ampolla abierta de Staphylococcus Epidermitis liofilizado.
+- **Responsable que autorizó y supervisó la ejecución:** Antonio Paredes de la Sal.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -138,13 +138,15 @@ Enumera los recursos reales: incluye el tubo de BHI de 8 mL de P07 y el material
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
-
+| Instrumental | Gradilla, pinzas, placa de Petri estéril, asa de siembra, pinzas, rotulador permanente y vaso de precipitado |
+| Equipos | Microscopio, mecheros Bünsen e incubadora |
+| Reactivos/materiales | medio de cultivo BHI líquido con sus tapones, polvo de las cepas bacterianas, pipeta Pasteur, papel de filtro, alcohol y agua destilada |
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel de filtro | Urbanos o asimilables a los urbanos |
+| Algodón de las cepas | Biológicos |
+| Placa de Petri | Biológicos |
+| Resto de ampollas con el polvo de las cepas bacterianas | Biológicos infeccioso |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -154,9 +156,9 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Identifica el sistema de contención y la incubadora; anota los parámetros reales y su fuente: ficha de cepa o protocolo local] |
-| Características del producto o resultado final | [Indica la ruta A/B, el crecimiento observado y, para B, cómo quedó el remanente y dónde se almacenó; anota tiempos y límites. No afirmes pureza sin control] |
+| Cálculos (si procede) | No procede |
+| Configuración de equipos (si procede) | No procede |
+| Características del producto o resultado final | Se observa el crecimiento de unas pequeñas partículas en el medio y se almacenó en la estufa. Y ha estado en estufa aproximadamente una semana |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -166,67 +168,67 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ![Verificación previa y trazabilidad de la cepa, sin datos identificables](../assets/P08/verificacion_y_trazabilidad_01.jpg)
 
-- **Pie de foto:** [Verificación de integridad, identificación y registro, sin mostrar códigos sensibles]
-- **Modalidad de la evidencia:** [Ejecución real / demostración parcial]
-- **Autoría y origen:** [Propia / compartida con tu equipo / material docente autorizado]
-
+- **Pie de foto:** - Se observa la integridad, fecha de realización y estado del tubo donde se encuentras las dos cepas de las que realizamos los cultivos. 
+- **Modalidad de la evidencia:** Ejecución real
+- **Autoría y origen:** Compartida con tu equipo
 ### Imagen 2 — Material preparado: BHI de P07
 
 ![Tubo de caldo BHI preparado en P07 y material dispuesto antes de la práctica](../assets/P08/bhi_p07_y_material_02.jpg)
 
-- **Pie de foto:** [Tubo de BHI de P07 y material dispuesto antes de abrir la ampolla]
-- **Control de seguridad asociado:** [Verificación previa del medio y del puesto]
-- **Origen de la imagen:** [Propia / demostración docente; especifica]
+- **Pie de foto:**- Se observan los tubos con el cultivo de BHI y los tubos con las ampollas que contienen las cepas.
+- **Control de seguridad asociado**:Compatibilidad del BHI de P07, estado del tubo y condiciones de incubación confirmados.
+  Integridad de la ampolla, trazabilidad y desviaciones registradas.
+- **Origen de la imagen:** Compartida con el equipo
 
 ### Imagen 3 — Preparación del área de trabajo
 
 ![Área de trabajo y sistema de contención preparados según el protocolo local](../assets/P08/area_de_trabajo_preparada_03.jpg)
 
-- **Pie de foto:** [Sistema de contención y EPI, sin mostrar manipulación si la fotografía no está autorizada]
-- **Control de seguridad asociado:** [Completa]
-- **Autoría y origen:** [Completa]
-
+- **Pie de foto:**-  Material dispuestos sobre el área de trabajo (en la mesa donde se encuentra el mechero bünsen, utilizado para crear esterilidad).
+- **Control de seguridad asociado:** algodón y utensilio manejados asépticamente, ampolla contenida en tubo secundario y condiciones de almacenamiento anotados. Control de esterilidad y viabilidad.
+- **Autoría y origen:** Compartida con el equipo
 ### Imagen 4 — Rehidratación o toma de polvo y cierre secundario
 
 ![Material cerrado tras la rehidratación de A o la toma de polvo y cierre secundario de B, si está autorizado](../assets/P08/rehidratacion_o_reserva_04.jpg)
 
-- **Pie de foto:** [Indica ruta A o B; fotografía solo después de cerrar la operación y sin interrumpir la técnica]
-- **Modalidad y momento:** [Ejecución real / registro docente autorizado]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:** - Se asegura que el tubo está bien cerrado e identificado antes de la incubación.
+- **Parámetros de incubación:** Se programa la estufa a 40º para incubar durante 24h.
+- **Autoría y origen:** Compartida con el equipo
 
 ### Imagen 5 — Tubo inoculado y entrada a incubación
 
 ![Tubo de BHI inoculado, cerrado e identificado sin datos sensibles](../assets/P08/tubo_inoculado_05.jpg)
 
-- **Pie de foto:** [Estado del tubo tras transferir la suspensión y antes de incubarlo]
-- **Parámetros de incubación:** [Referencia al registro, sin inventar valores]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:** - Tras la incubación se observa turbidez en el tubo que contiene Staphylococcus Epidermitis.
+- **Relación con la interpretación:** Permite concluir que en los tubos con turbidez ha crecido el agente cultivado y en los que no se observa modificación no ha crecido nada.
+- **Autoría y origen:** Compartida con el equipo
 
 ### Imagen 6 — Lectura del resultado
 
 ![Registro de lectura del tubo y controles autorizados](../assets/P08/lectura_y_controles_06.jpg)
 
-- **Pie de foto:** [Hallazgo observado y controles disponibles; no atribuyas pureza por aspecto]
-- **Relación con la interpretación:** [Explica qué permite concluir y qué queda pendiente]
-- **Autoría y origen:** [Completa]
-
+- **Pie de foto:** - Tras la incubación se observa turbidez en el tubo que contiene Staphylococcus Epidermitis.
+- **Relación con la interpretación:** Permite concluir que en los tubos con turbidez ha crecido el agente cultivado y en los que no se observa modificación no ha crecido nada.
+- **Autoría y origen:** Compartida con el equipo
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| Vertido del caldo BHI durante la realización del cultivo | Difícil manejo del tubo con el medio de cultivo líquido abierto mientras se hace la toma la cepa | No se realizó ninguna medida correctora, se cultivó la cepa, pero con menos medio de cultivo | No se puede saber, ya que en ningún tubo con BHI se observó crecimiento |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la trazabilidad y el resultado del tubo de BHI a partir de los registros y controles disponibles. Distingue crecimiento observado, viabilidad confirmada y pureza; explica cómo una desviación, ausencia de crecimiento o dato no disponible cambia la decisión profesional.
 
-[Escribe aquí tu interpretación técnica.]
+Se observó un ligero crecimiento en forma de pequeñas partículas dispersas por el medio BHI, lo que indica una posible presencia de microorganismos. Sin embargo, no se puede confirmar su viabilidad ni pureza únicamente mediante la observación, por lo que sería necesario realizar pruebas complementarias.
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento seguido y el resultado obtenido permitieron alcanzar el objetivo de recuperar la cepa en BHI líquido? Si aplicaste B, valora además si el remanente puede considerarse una reserva fiable. Justifica ambas valoraciones.
 
-[Escribe aquí tu conclusión.]
+El procedimiento realizado ha permitido recuperar la cepa liofilizada y comprobar que mantiene su viabilidad, ya que se ha observado crecimiento en el medio BHI líquido. Sin embargo, el crecimiento ha sido escaso, con pocas partículas visibles, lo que indica que la recuperación no ha sido muy abundante. A pesar de ello, se puede considerar que la recuperación ha sido positiva, puesto que se ha conseguido reactivar parte de los microorganismos. Por tanto, se ha alcanzado el objetivo principal de la práctica, aunque sería recomendable realizar una nueva incubación o comprobar el crecimiento mediante una siembra en medio sólido para confirmar la recuperación de la cepa.
+
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -234,31 +236,35 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué verificaste antes de abrir la ampolla y por qué debe comprobarse que el BHI de P07 es adecuado para esa cepa? Si aplicaste B, ¿cómo evitaste contaminar o dispersar el polvo?
 
-   [Respuesta del alumnado]
+     La ampolla ya se encontraba abierta por otros compañeros, pero habría que verificar su integridad, observando que el algodón se encuentra en condiciones de asepsia y que tanto la extracción del polvo (cepa liofilizada) como el manejo de los utensilios se realiza de forma adecuada, con los materiales esterilizados.
+   Esto se consigue mediante la utilización del mechero bünsen y siguiendo el protocolo específico.
 
 2. **Interpretación:** ¿Qué evidencias permiten valorar crecimiento, viabilidad y pureza, y qué limitación tiene observar solo el aspecto del caldo?
 
-   [Respuesta del alumnado]
+ Las evidencias que permiten valorar el crecimiento, viabilidad y pureza del cultivo es la observación del aspecto del caldo tras la incubación 24 horas a 37-40ºC.
+   La limitación de la observación del caldo tras la incubación se resume en que, al ser un cultivo en medio líquido al no crecer bastante no se puede observar de forma correcta, con lo cuál puede llevar a confusiones.
 
 3. **Conclusiones:** ¿Qué decisión profesional tomarías con el resultado y los controles disponibles: continuar, repetir, detener o escalar? Explica el criterio aplicado.
 
-   [Respuesta del alumnado]
+  La decisión que tomaría sería repetir el cultivo, ya que no se observó crecimiento en ningún cultivo realizado.
+   Esta decisión sería la más adecuada, puesto que puede haber un error en la toma de la cepa, en el mismo medio de cultivo (caldo BHI) o en las condiciones de incubación.
+
 
 4. **Aprendizaje y transferencia:** ¿Qué principio de trazabilidad o bioseguridad aplicarás cuando trabajes con material conservado, medios de cultivo o resultados de identificación en prácticas posteriores?
 
-   [Respuesta del alumnado]
+  El más importante es trabajar en condiciones de asepsia y con todos los materiales esterilizados, prestando especial atención al abrir la cepa y el medio de cu
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
-| Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
-| UD / RA / CE | `UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
-| Modalidad y origen de la evidencia | [Completa] |
-| Referencia autorizada de protocolo o caso | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Identificador de práctica | P08 |
+| Fecha | 28/10/2026 |
+| UD / RA / CE | UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e |
+| Agrupamiento | Equipo: Diego Pacheco, Rebeca Vicho, Miriam García, Ariadna Seguro, Paula Escobar y Cristina Manzano. |
+| Modalidad y origen de la evidencia | Modalidad: real autorizada; evidencias compartidas con el equipo. |
+| Referencia autorizada de protocolo o caso | Ruta B; [instrucciones de la CECT aportadas](https://www.uv.es/uvweb/coleccion-espanola-cultivos-tipo/es/documentacion/instrucciones-tecnicas-procedimientos/instrucciones-uso-productos-cect-1285953961369.html)|
+| Controles | Autorización, identidad, riesgo, ficha de la cepa y responsable registrados antes de abrir, compatibilidad del BHI de P07, estado del tubo y condiciones de incubación confirmados (se observa que el tubo de caldo BHI se encuentra en óptimas condiciones para su utilización), integridad de la ampolla, trazabilidad y desviaciones registradas (no se ha detectado ninguna incidencia en cuanto a la ampolla que contiene la cepa), ruta B identificada y realizada, con los utensilio manejados asépticamente, ampolla contenida en tubo secundario y condiciones de almacenamiento anotadas, imágenes o evidencias identificadas como ejecución real o demostración autorizada, sin atribuir una modalidad distinta. |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
