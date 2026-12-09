@@ -104,14 +104,14 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha de ejecución:** [dd/mm/aaaa]
-- **Fecha de lectura, si procede:** [dd/mm/aaaa / pendiente / no aplicaba]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada; indica si fue individual o por parejas]
-- **Código autorizado del cultivo de trabajo de P08 y de la placa:** [Completa sin incluir datos sensibles]
+- **Nombre y apellidos:** Diego Pacheco Calderón
+- **Fecha de ejecución:** -  04/11/2026
+- **Fecha de lectura, si procede:** 05/11/2026
+- **Grupo:** 2º LCB; grupo 3
+- **Pareja de trabajo, si procede:** Grupo: Diego Pacheco, Cristina Manzano y Rebeca Vicho
+- **Rol o tarea principal que realizaste:** Siembra en estría en un medio de cultivo sólido en placa
+- **Modalidad realmente realizada:** Ejecución real supervisada
+- **Código autorizado del cultivo de trabajo de P08 y de la placa:** Agar nutritivo realizado el 28/10/2026
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -121,13 +121,14 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | El instrumental que hemos utilizado ha sido: asa de siembra, gradilla, placas con medio sólido y cultivo en medio liquido de la P08 |
+| Equipos |Hemos utilizado el mechero Bunsen|
+| Reactivos/materiales | Papel de filtro para preparar el material antes de dirigirnos a los mecheros |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Guantes| Biológico (si ha entrado en contacto con el cultivo) si no es así es asimilable a lo urbano |
+
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -137,9 +138,9 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) | No procede |
+| Configuración de equipos (si procede) | Se ha utilizado el mechero Bünsen. La llama debe estar azul (no naranja) y hay que tener cuidado con la fuente de gas |
+| Características del producto o resultado final | Tras la incubación no se observó crecimiento |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -149,43 +150,52 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 ![Preparación segura](../assets/P10/preparacion_segura_01.jpg)
 
-- **Pie de foto:** [Qué se observa: EPI, puesto desinfectado, placa etiquetada o material dispuesto]
-- **Control de seguridad o trazabilidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** - Se observa el puesto desinfectado con alcohol de 70, nuestra placa etiquetada, el material mencionado anteriormente y de EPIS la bata y guantes.
+- **Control de seguridad o trazabilidad que demuestra:** Placa marcada con la cepa o muestra, la fecha de inoculación y la persona o grupo responsable; tubo y medio íntegros; EPI y desinfección aplicados conforme al [PNT-010 del centro](#16-fuentes-tecnicas-y-documentales).
+- **Autoría:** Compartida con pareja
 
 ### Imagen 2 — Patrón de siembra
 
 ![Patrón de siembra](../assets/P10/patron_de_siembra_o_demostracion_02.jpg)
 
-- **Pie de foto:** [Qué se observa durante la estría]
-- **Decisión técnica asociada:** [Completa]
-- **Origen de la imagen:** [Ejecución propia supervisada; indica quién la tomó]
+- **Pie de foto:** - Se observa la realización de la siembra en estría simple, extendiendo la muestra sobre la superficie del agar con un asa de siembra, manteniendo las condiciones de seguridad y evitando contaminaciones.
+- **Decisión técnica asociada:** Estría continua realizada sin perforar el agar ni cruzar líneas; modalidad real anotada.
+- **Origen de la imagen:** Ejecución propia.
 
 ### Imagen 3 — Lectura macroscópica
 
 ![Lectura macroscópica](../assets/P10/lectura_macroscopica_o_resultado_docente_03.jpg)
 
-- **Pie de foto:** [Patrón, aspecto general o resultado que se interpreta]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita la conclusión]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:**- Se observa el crecimiento de colonias en la placa, valorando su distribución, aspecto general y patrón de crecimiento para interpretar el resultado de la siembra.
+- **Relación con el resultado principal:** Placa invertida e incubada bajo las condiciones confirmadas para la bacteria inoculada; asa esterilizada o desechada según el tipo y la ruta autorizada.
+- Lectura macroscópica autorizada descrita sin afirmar identidad ni pureza.
+- **Autoría y origen:** En pareja.
+ 
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No se observaron errores durante la preparación del material ni durante la siembra | No fue necesario aplicar medidas correctoras, ya que el procedimiento se realizó correctamente. | No. la práctica pudo desarrollarse con normalidad. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad de la técnica y el patrón de crecimiento observado. Explica qué controles apoyan la lectura, qué incidencia podría explicar un resultado no esperado y por qué una descripción macroscópica no permite identificar de forma definitiva un microorganismo ni declarar pureza sin controles posteriores.
 
-[Escribe aquí tu interpretación técnica.]
+La siembra en estría simple continua se realizó para cultivar los microorganismos Staphylococcus y Carnobacterium en un medio sólido. La técnica consiste en extender el inóculo por la superficie del agar, manteniendo las condiciones de esterilidad. Los resultados se valorarán después de la incubación, observando si se produce crecimiento microbiano. Para identificar los microorganismos y comprobar la pureza del cultivo serían necesarias pruebas posteriores.
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora si alcanzaste el objetivo de realizar una siembra en estría simple o continua de forma segura. Relaciona razonadamente el objetivo con el procedimiento y el resultado registrado; identifica cualquier limitación o resultado pendiente.
 
-[Escribe aquí tu conclusión.]
+El objetivo de realizar una siembra en estría simple se ha alcanzado al cumplir los objetivos que en la práctica se presentan:
+- Preparar el puesto, el material y la placa de acuerdo con el protocolo.
+- Aplicar una secuencia de inoculación aséptica con la ayuda del mechero Bünsen bajo supervisión del profesor.
+- Reconocer los puntos de control que reducen contaminación cruzada y aerosoles, como son la apertura del medio de cultivo que contiene la cepa fuera de la zona aséptica, entre otros riesgos de contaminación.
+- Describir el patrón de crecimiento observado en una placa segura o en una evidencia docente, el cuál no se ha podido observar porque no ha presentado crecimiento.
+- Diferenciar entre una observación macroscópica y una identificación definitiva, como se puede observar tras el análisis de la placa después de la incubación.
+- Registrar la técnica, la trazabilidad, las incidencias y el resultado de forma rigurosa, como se evidencia durante todos los apartados de este informe.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -193,31 +203,31 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento.** ¿Por qué es crítico el tiempo de enfriamiento del asa de siembra tras esterilizarla a la llama, y cómo te aseguraste de hacerlo correctamente sin comprometer la zona de esterilidad?
 
-[Respuesta del alumnado]
+El tiempo de enfriamiento del asa después de esterilizarla en la llama es fundamental porque, si se utiliza cuando todavía está caliente, puede quemar a los microorganismos del inóculo e impedir que crezcan. Se debe esperar unos segundos sin tocar ninguna superficie ni acercar el asa a materiales contaminados, manteniéndola dentro de la zona de trabajo estéril.
 
 **2. Interpretación.** Si aparecen colonias con morfologías claramente distintas a lo largo de las estrías, ¿qué evidencia visual te ayudaría a discernir si el cultivo líquido original era mixto o si hubo una contaminación ambiental durante la apertura de la placa?
 
-[Respuesta del alumnado]
+Si aparecen colonias con morfologías diferentes, por ejemplo con distinto tamaño, color, forma o textura, podría indicar que el cultivo líquido original tenía microorganismos. Sin embargo, si las colonias aparecen de forma individual y salteadas, especialmente en zonas lejos de las estrías, podría sospecharse una contaminación ambiental durante la apertura de la placa. Para diferenciarlos sería necesario comparar los resultados con los controles de calidad.
 
 **3. Conclusiones.** Basándote en la presencia, cantidad y separación de las colonias aisladas, ¿qué puedes concluir de forma definitiva sobre la viabilidad y la concentración del cultivo líquido de partida?
 
-[Respuesta del alumnado]
+Teniendo en cuenta que el cultivo líquido presentaba una ligera turbidez, pero no se observaban colonias aisladas, la turbidez podía indicar la presencia de microorganismos en suspensión. Si tras realizar la siembra aparecen colonias aisladas, se confirmaría que existían microorganismos viables capaces de crecer en el medio sólido. Sin embargo, la cantidad de colonias obtenidas no permite determinar la concentración inicial del cultivo.
 
 **4. Aprendizaje y transferencia.** Si tuvieras que redactar el Procedimiento Normalizado de Trabajo (PNT) para enseñar esta siembra continua a un técnico recién contratado, ¿qué «vicio» procedimental o error de postura destacarías como el más urgente de prevenir desde el primer intento?
 
-[Respuesta del alumnado]
+Uno de los errores más importantes que destacaría sería hacer demasiada presión con el asa sobre el medio de cultivo. Esto puede provocar rotura del agar, dañar el medio de cultivo y dificultar el aislamiento de las colonias. También hay que tener una postura adecuada y realizar movimientos suaves, evitando tocar los bordes de la placa y reducir lo máximo posible el tiempo que permanece abierta la placa para prevenir contaminaciones.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
-| Identificador de práctica | `P10` |
-| Fecha de ejecución / lectura | [Completa] |
-| UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Placa, medio y referencia autorizada | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Identificador de práctica | P10 |
+| Fecha de ejecución / lectura | Ejecución: 04/11/2026 |
+| UD / RA / CE | UD3 / RA04 / CE04.a–CE04.e |
+| Agrupamiento | Grupo: Diego Pacheco, Cristina Manzano y Rebeca Vicho |
+| Modalidad y origen del material o evidencia | Cepas crecidas en medio líquido (caldo BHI) |
+| Placa, medio y referencia autorizada | medio agar nutritivo |
+| Controles | Utilización de mechero Bünsen para crear zona aséptica |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
